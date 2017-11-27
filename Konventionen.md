@@ -19,4 +19,4 @@ Definition|`definition`
 
 Bedenkt bitte, dass `$...$` und `$$...$$` TeX-Stil sind, während `\(...\)` und `\[...\]` besser zu LaTeX passen. Letzteres ist also vorzuziehen.
 
-`\mKer`, `\mRg`, `\mdim` und `\mIm` können verwendet werden, um Operatoren im nicht-kursiv-Stil zu erhalten (sind einfach definiert als `\text{Ker }` usw.)
+`\mKer`, `\mRg`, `\mdim` und `\mIm` können verwendet werden, um Operatoren im nicht-kursiv-Stil zu erhalten (die sind definiert als amsmath-Mathematik-Operatoren und werden deshalb von LaTeX ein bisschen schicker formatiert).
