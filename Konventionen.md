@@ -5,7 +5,7 @@ Also die Dinger, die mit `\begin{...}` anfangen und `\end{...}` aufhören.
 Format | Befehl
 --------|--------
 Beispiel|`exa`
-Beweis|`prof`
+Beweis|`proof`
 Lemma|`lemma`
 Proposition|`proposition`
 Korollar|`korollar`
